@@ -8,10 +8,10 @@
 <style>
 :root{--ink:#172b4d;--muted:#65758b;--line:#dfe7f0;--blue:#2563eb;--teal:#087e8b;--bg:#f5f8fc;--white:#fff;--red:#b42318;--amber:#a15c00;--green:#087443;--shadow:0 12px 34px rgba(30,55,90,.07)}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;color:var(--ink);line-height:1.55}button,input,select{font:inherit}.top{background:linear-gradient(115deg,#102b52,#145c79);color:white;padding:26px max(20px,calc((100vw - 1120px)/2));padding-bottom:30px}.topline{display:flex;align-items:center;gap:11px}.logo{width:42px;height:42px;border:1px solid #ffffff55;border-radius:13px;display:grid;place-items:center;font-size:23px;background:#ffffff12}.top h1{font-size:clamp(20px,3vw,28px);line-height:1.2;margin:0;font-weight:720}.top p{margin:9px 0 0 53px;color:#d5e6f1;font-size:14px}.wrap{max-width:1120px;margin:-14px auto 45px;padding:0 20px;display:grid;grid-template-columns:minmax(0,1.45fr) minmax(280px,.75fr);gap:18px;align-items:start}.card{background:var(--white);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);padding:22px;margin-bottom:16px}.card h2{font-size:17px;margin:0 0 17px;display:flex;align-items:center;gap:10px}.num{background:#eaf2ff;color:var(--blue);height:26px;width:26px;border-radius:9px;display:inline-grid;place-items:center;font-size:13px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.field label,.question-label{display:block;font-size:13px;font-weight:650;color:#344563;margin-bottom:7px}.field input[type=text],.field input[type=datetime-local]{width:100%;height:43px;border:1px solid #ccd7e4;border-radius:9px;padding:0 12px;color:var(--ink);background:white;outline:none}.field input:focus{border-color:#5b8def;box-shadow:0 0 0 3px #dbeafe}.upload{border:1.5px dashed #bdcada;border-radius:12px;background:#fafcff;padding:17px;display:flex;gap:14px;align-items:center;cursor:pointer;min-height:105px}.upload:hover{border-color:var(--blue);background:#f5f9ff}.upload-icon{font-size:26px;background:#eaf2ff;width:45px;height:45px;border-radius:12px;display:grid;place-items:center}.upload strong{font-size:14px}.upload small{display:block;color:var(--muted);font-size:12px;margin-top:3px}.upload input{display:none}.photo-list{display:flex;gap:9px;flex-wrap:wrap;margin-top:12px}.thumb{position:relative;width:86px;height:76px;border-radius:9px;overflow:hidden;border:1px solid var(--line)}.thumb img{width:100%;height:100%;object-fit:cover}.thumb button{position:absolute;right:3px;top:3px;border:0;border-radius:50%;width:21px;height:21px;background:#16243bcc;color:white;cursor:pointer;line-height:1}.metric{padding:15px 0;border-top:1px solid #edf1f6}.metric:first-of-type{border-top:0;padding-top:0}.options{display:flex;flex-wrap:wrap;gap:8px}.opt{position:relative}.opt input{position:absolute;opacity:0;pointer-events:none}.opt span{display:block;border:1px solid #d4deea;padding:8px 12px;border-radius:9px;font-size:13px;color:#344563;cursor:pointer;background:white;transition:.15s}.opt input:checked+span{border-color:#4f7fe8;background:#edf4ff;color:#174ea6;box-shadow:inset 0 0 0 1px #4f7fe8}.hint{font-size:12px;color:var(--muted);margin:7px 0 0}.notice{border-radius:10px;padding:11px 13px;font-size:12px;background:#fff8e8;color:#805000;margin-top:13px}.result{position:sticky;top:16px}.result-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px}.result-head h2{margin:0}.live{font-size:11px;color:var(--green);background:#e8f7ef;border-radius:999px;padding:5px 9px}.gradebox{background:linear-gradient(145deg,#f0f6ff,#f3fbfc);border:1px solid #dce9f5;border-radius:14px;text-align:center;padding:19px 15px;margin-bottom:14px}.grade-caption{font-size:12px;color:var(--muted)}.grade{font-size:53px;font-weight:760;line-height:1.16;color:#1d4ed8;margin:4px 0}.grade small{font-size:18px}.gradename{font-weight:700;font-size:17px}.reason{font-size:13px;color:#52647c;margin:12px 0 0;text-align:left;background:#ffffffc9;border-radius:9px;padding:11px 12px}.summary{font-size:13px;color:#52647c;margin:0}.action{width:100%;margin-top:14px;border:0;border-radius:10px;background:#1d4ed8;color:white;font-weight:650;height:44px;cursor:pointer}.action:hover{background:#1942b8}.secondary{background:#eef3fa;color:#344563}.secondary:hover{background:#e1eaf5}.alert{display:none;margin-top:12px;border-radius:10px;padding:12px;background:#fff0ee;color:#9b2118;font-size:13px;font-weight:600}.alert.show{display:block}.protocol{font-size:12px;color:#62738a}.protocol details{margin-top:10px}.protocol summary{cursor:pointer;color:#365478;font-weight:650}.protocol ul{padding-left:18px;margin:8px 0}.foot{text-align:center;color:#8290a2;font-size:11px;padding:0 15px 25px}.toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:#183451;color:white;padding:10px 16px;border-radius:9px;font-size:13px;opacity:0;transition:.2s;pointer-events:none}.toast.show{opacity:1}
-.field input[type=number],.cloud-actions input{width:100%;height:43px;border:1px solid #ccd7e4;border-radius:9px;padding:0 12px;color:var(--ink);background:#fff;outline:none}.field input[type=number]:focus,.cloud-actions input:focus{border-color:#5b8def;box-shadow:0 0 0 3px #dbeafe}.detail-field{margin-top:12px;max-width:340px}.size-grid{grid-template-columns:repeat(3,1fr)}.complication-options{margin-top:9px}.cloud-panel{background:#f8fbff;border:1px solid #e3ebf5;border-radius:12px;padding:14px}.cloud-actions{margin:12px 0 0;align-items:center}.cloud-actions input{width:auto;min-width:160px;height:38px;font-size:13px}.cloud-actions [hidden]{display:none!important}
+.field input[type=number],.cloud-actions input{width:100%;height:43px;border:1px solid #ccd7e4;border-radius:9px;padding:0 12px;color:var(--ink);background:#fff;outline:none}.field input[type=number]:focus,.cloud-actions input:focus{border-color:#5b8def;box-shadow:0 0 0 3px #dbeafe}.detail-field{margin-top:12px;max-width:340px}.size-grid{grid-template-columns:repeat(3,1fr)}.complication-options{margin-top:9px}.cloud-panel{background:#f8fbff;border:1px solid #e3ebf5;border-radius:12px;padding:14px}.cloud-actions{margin:12px 0 0;align-items:center}.cloud-actions input{width:auto;min-width:160px;height:38px;font-size:13px}[hidden]{display:none!important}button:disabled{opacity:.55;cursor:wait}
 .archive{grid-column:1/-1}.archive-tools{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 14px}.toolbtn{border:1px solid #cfdae8;border-radius:9px;background:white;color:#344563;padding:9px 13px;font-size:13px;font-weight:650;cursor:pointer}.toolbtn.primary{background:#1d4ed8;color:white;border-color:#1d4ed8}.toolbtn.danger{color:#a52a21;border-color:#ecc9c5}.toolbtn:hover{filter:brightness(.97)}.archive-note{font-size:12px;color:var(--muted);margin:-7px 0 13px}.table-wrap{overflow:auto;border:1px solid var(--line);border-radius:10px}.records-table{width:100%;border-collapse:collapse;min-width:760px;font-size:13px}.records-table th,.records-table td{text-align:left;padding:10px 11px;border-bottom:1px solid #edf1f6;vertical-align:middle}.records-table th{background:#f7f9fc;color:#52647c;font-size:12px;white-space:nowrap}.records-table tr:last-child td{border-bottom:0}.records-table .check{width:35px}.empty-row{text-align:center!important;color:#8290a2;padding:22px!important}.records-table img{height:38px;width:48px;object-fit:cover;border-radius:5px;vertical-align:middle;margin-right:3px}.row-delete{border:0;color:#a52a21;background:#fff0ee;border-radius:7px;padding:6px 9px;cursor:pointer}.record-count{margin-left:auto;font-size:12px;color:var(--muted);align-self:center}
 @media(max-width:760px){.wrap{display:block;margin-top:-12px;padding:0 12px}.top{padding:20px 16px 27px}.top p{margin-left:0}.card{padding:17px;border-radius:14px}.result{position:static}.grid{grid-template-columns:1fr}.grade{font-size:46px}.record-count{width:100%;margin:0}}
-@media print{body{background:#fff}.top{background:#fff;color:#172b4d;padding:10px 0}.top p{color:#65758b}.wrap{display:block;max-width:none;margin:10px 0;padding:0}.card{box-shadow:none;break-inside:avoid}.result{position:static}.action,.upload,.toast{display:none!important}.foot{padding:10px}}
+@media print{body{background:#fff}.top{background:#fff;color:#172b4d;padding:10px 0}.top p{color:#65758b}.wrap{display:block;max-width:none;margin:10px 0;padding:0}.card{box-shadow:none;break-inside:avoid}.result{position:static}.action,.upload,.toast,.archive{display:none!important}.foot{padding:10px}}
 </style>
 </head>
 <body>
@@ -24,7 +24,7 @@
       <div class="field"><label for="patient">患者姓名</label><input id="patient" type="text" autocomplete="name" placeholder="请输入患者姓名"></div>
       <div class="field"><label for="record">病历号</label><input id="record" type="text" placeholder="请输入病历号"></div>
       <div class="field"><label for="date">采集日期与时间</label><input id="date" type="datetime-local"></div>
-      <div class="field"><label>伤口照片</label><label class="upload" for="photos"><span class="upload-icon">📷</span><span><strong>选择或拍摄照片</strong><small>图片仅在当前页面预览，不会上传到服务器</small></span><input id="photos" type="file" accept="image/*" capture="environment" multiple></label><div class="photo-list" id="photoList"></div></div>
+      <div class="field"><label>伤口照片</label><label class="upload" for="photos"><span class="upload-icon">📷</span><span><strong>选择或拍摄照片</strong><small>登录后点击保存，将照片上传至云端私有存储</small></span><input id="photos" type="file" accept="image/*" capture="environment" multiple></label><div class="photo-list" id="photoList"></div></div>
     </div>
   </div>
   <div class="card">
@@ -76,14 +76,16 @@
 </aside>
 <section class="card archive">
   <h2><span class="num">4</span>患者档案管理</h2>
-  <p class="archive-note">连接 Supabase 并登录后，患者档案和照片会上传到云端私有存储；未连接时只保存在本机浏览器。</p>
-  <div class="metric cloud-panel"><div class="question-label">云端存储连接</div><div class="grid"><div class="field"><label for="supabaseUrl">Supabase Project URL</label><input id="supabaseUrl" type="text" placeholder="https://你的项目.supabase.co"></div><div class="field"><label for="supabaseKey">Supabase anon / publishable key</label><input id="supabaseKey" type="text" placeholder="公开 anon key（不是 service_role key）"></div></div><div class="archive-tools cloud-actions"><button class="toolbtn" id="connectCloud">保存连接</button><input id="cloudEmail" type="text" placeholder="登录邮箱"><input id="cloudPassword" type="password" placeholder="密码"><button class="toolbtn primary" id="cloudLogin">登录</button><button class="toolbtn" id="cloudSignup">注册账号</button><button class="toolbtn danger" id="cloudLogout" hidden>退出登录</button><span class="record-count" id="cloudStatus">本地模式</span></div></div>
-  <p class="archive-note" id="cloudPrivacy">云端模式仅显示当前账号拥有的档案。请先完成下方 README 中的 Supabase 表、私有存储桶和 RLS 策略配置。</p>
+  <p class="archive-note">云端连接已配置。注册或登录后，点击“保存本例并继续下一名患者”即可上传档案和照片。</p>
+  <div class="metric cloud-panel"><div class="question-label">账号登录</div><div class="archive-tools cloud-actions"><input id="cloudEmail" type="email" autocomplete="username" placeholder="登录邮箱" aria-label="登录邮箱"><input id="cloudPassword" type="password" autocomplete="current-password" placeholder="密码" aria-label="登录密码"><button class="toolbtn primary" id="cloudLogin">登录</button><button class="toolbtn" id="cloudSignup">注册账号</button><button class="toolbtn danger" id="cloudLogout" hidden>退出登录</button><span class="record-count" id="cloudStatus" role="status" aria-live="polite">未登录</span></div></div>
+  <p class="archive-note" id="cloudPrivacy" style="margin-top:12px">普通账号只能查看自己的档案；经授权的管理员可查看、导出和删除所有账号的档案及照片。</p>
+  <div class="archive-tools" id="adminTools" hidden><strong style="font-size:13px;color:#174ea6">管理员工作台</strong><select id="adminScope" class="toolbtn" aria-label="档案范围"><option value="all">所有账号的档案</option><option value="mine">仅我录入的档案</option></select></div>
+  <div class="archive-tools"><button class="toolbtn" id="refreshCloud">刷新档案</button><span class="hint" id="roleHint"></span></div>
   <div class="archive-tools"><button class="toolbtn primary" id="exportJson">导出全部数据（JSON，含照片）</button><button class="toolbtn" id="exportCsv">导出表格（CSV）</button><button class="toolbtn danger" id="deleteSelected">删除所选</button><span class="record-count" id="recordCount">共 0 例</span></div>
   <div class="table-wrap"><table class="records-table"><thead><tr><th class="check"><input type="checkbox" id="selectAll" aria-label="全选"></th><th>患者编号</th><th>姓名</th><th>病历号</th><th>采集时间</th><th>Wagner 级别</th><th>照片</th><th>操作</th></tr></thead><tbody id="recordRows"><tr><td class="empty-row" colspan="8">暂无已保存的患者档案</td></tr></tbody></table></div>
 </section>
 </main>
-<footer class="foot">患者资料与照片仅保存在当前浏览器本地；请妥善管理设备与导出文件。</footer>
+<footer class="foot">登录后保存的资料和照片存储于云端；授权管理员可管理全部档案。请妥善保管账号与导出文件。</footer>
 <div class="toast" id="toast">已清空本次评估</div>
 <script>
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
@@ -131,31 +133,275 @@ $('#selectAll').onchange=e=>$$('.row-check').forEach(x=>x.checked=e.target.check
 $('#deleteSelected').onclick=()=>deleteRecords($$('.row-check:checked').map(x=>x.value));
 $('#exportJson').onclick=()=>{const rows=orderedRecords().map((r,i)=>({...r,patientNumber:`患者${String(i+1).padStart(3,'0')}`}));download(`糖尿病足Wagner患者数据_${fileStamp()}.json`,JSON.stringify({exportedAt:new Date().toISOString(),records:rows},null,2),'application/json;charset=utf-8')};
 $('#exportCsv').onclick=()=>{const rows=orderedRecords(),head=['患者编号','姓名','病历号','采集时间','Wagner级别','分级名称','溃疡','创面最深组织','深部感染并发症','坏疽范围','部位','其他部位/侧别','长(cm)','宽(cm)','深(cm)','创面床表现','局部感染表现','具体并发症','照片数量','判级依据'],q=v=>'"'+String(v??'').replace(/"/g,'""')+'"',lines=[head.map(q).join(',')];rows.forEach((r,i)=>{const d=r.details||{};lines.push([`患者${String(i+1).padStart(3,'0')}`,r.patient,r.recordNo,new Date(r.collectedAt).toLocaleString('zh-CN',{hour12:false}),r.grade,r.gradeName,r.indicators.ulcer,r.indicators.depth,r.indicators.infection,r.indicators.gangrene,(d.sites||[]).join('、'),d.siteOther,d.length,d.width,d.woundDepth,(d.bed||[]).join('、'),(d.localSigns||[]).join('、'),(d.complications||[]).join('、'),(r.photos||[]).length,r.reason].map(q).join(','))});download(`糖尿病足Wagner患者数据_${fileStamp()}.csv`,'\ufeff'+lines.join('\r\n'),'text/csv;charset=utf-8')};
-// Optional Supabase cloud mode. The publishable key is safe to expose only with the RLS policies in README.
-const CLOUD_CONFIG_KEY='wagner-supabase-config-v1', CLOUD_SESSION_KEY='wagner-supabase-session-v1', CLOUD_BUCKET='wagner-foot-photos';
-let cloudSession=null, cloudRows=[];
-function loadCloudConfig(){try{return JSON.parse(localStorage.getItem(CLOUD_CONFIG_KEY)||'{}')}catch{return{}}}
-function saveCloudConfig(){const cfg={url:$('#supabaseUrl').value.trim().replace(/\/$/,''),key:$('#supabaseKey').value.trim()};localStorage.setItem(CLOUD_CONFIG_KEY,JSON.stringify(cfg));return cfg}
-function cloudHeaders(token){const c=loadCloudConfig();if(!c.url||!c.key)throw new Error('请先填写并保存 Supabase Project URL 和 anon / publishable key。');return{apikey:c.key,Authorization:`Bearer ${token||c.key}`}}
-async function cloudRequest(path,options={},retry=true){const cfg=loadCloudConfig(),headers={...cloudHeaders(cloudSession?.access_token),...(options.headers||{})};if(options.body&&!(options.body instanceof Blob)&&typeof options.body!=='string')headers['Content-Type']='application/json';let res=await fetch(cfg.url+path,{...options,headers});if(res.status===401&&retry&&cloudSession?.refresh_token){const refreshed=await fetch(`${cfg.url}/auth/v1/token?grant_type=refresh_token`,{method:'POST',headers:{apikey:cfg.key,'Content-Type':'application/json'},body:JSON.stringify({refresh_token:cloudSession.refresh_token})});if(refreshed.ok){cloudSession=await refreshed.json();localStorage.setItem(CLOUD_SESSION_KEY,JSON.stringify(cloudSession));return cloudRequest(path,options,false)}}const body=await res.text();let data;try{data=body?JSON.parse(body):null}catch{data=body}if(!res.ok)throw new Error(data?.msg||data?.message||data?.error_description||data?.error||`Supabase 请求失败 (${res.status})`);return data}
-function cloudStatus(text,online=false){$('#cloudStatus').textContent=text;$('#cloudStatus').style.color=online?'var(--green)':'var(--muted)';$('#cloudLogout').hidden=!online;$('#cloudLogin').hidden=online;$('#cloudSignup').hidden=online}
-async function cloudAuth(kind){try{const cfg=saveCloudConfig(),email=$('#cloudEmail').value.trim(),password=$('#cloudPassword').value;if(!cfg.url||!cfg.key)throw new Error('先填写 Supabase URL 和 anon key。');if(!email||!password)throw new Error('请填写邮箱和密码。');const endpoint=kind==='signup'?'/auth/v1/signup':'/auth/v1/token?grant_type=password';const data=await cloudRequest(endpoint,{method:'POST',body:JSON.stringify({email,password})});if(!data?.access_token){cloudStatus('注册已提交，请按 Supabase 邮件确认后登录');alert('注册请求已提交。若 Supabase 开启邮箱确认，请先点击收到的确认邮件，再回来登录。');return}cloudSession=data;localStorage.setItem(CLOUD_SESSION_KEY,JSON.stringify(data));$('#cloudPassword').value='';cloudStatus(`已登录：${data.user?.email||email}`,true);await refreshCloudRecords()}catch(e){alert(`云端连接失败：${e.message}`)}}
-async function cloudLogout(){cloudSession=null;localStorage.removeItem(CLOUD_SESSION_KEY);cloudRows=[];cloudStatus('本地模式');renderRecords()}
-async function refreshCloudRecords(){try{if(!cloudSession){renderRecords();return}const rows=await cloudRequest('/rest/v1/wagner_records?select=*&order=collected_at.asc,created_at.asc');cloudRows=Array.isArray(rows)?rows:[];await renderCloudRecords();cloudStatus(`云端：${cloudSession.user?.email||'已登录'} · ${cloudRows.length} 例`,true)}catch(e){alert(`读取云端档案失败：${e.message}`)}}
-async function signedPhoto(path){const data=await cloudRequest(`/storage/v1/object/sign/${CLOUD_BUCKET}/${path.split('/').map(encodeURIComponent).join('/')}`,{method:'POST',body:JSON.stringify({expiresIn:3600})});return data.signedURL?.startsWith('http')?data.signedURL:loadCloudConfig().url+data.signedURL}
-async function renderCloudRecords(){const body=$('#recordRows');body.replaceChildren();const rows=[...cloudRows].sort((a,b)=>new Date(a.collected_at)-new Date(b.collected_at)||new Date(a.created_at)-new Date(b.created_at));$('#recordCount').textContent=`云端共 ${rows.length} 例`;$('#selectAll').checked=false;if(!rows.length){body.innerHTML='<tr><td class="empty-row" colspan="8">当前账号暂无云端档案</td></tr>';return}for(let i=0;i<rows.length;i++){const r=rows[i],photos=Array.isArray(r.photo_paths)?r.photo_paths:[],urls=await Promise.all(photos.slice(0,3).map(p=>signedPhoto(p).catch(()=>''))),preview=urls.filter(Boolean).map((u,j)=>`<a href="${esc(u)}" target="_blank" rel="noopener"><img src="${esc(u)}" alt="伤口照片 ${j+1}"></a>`).join('')+(photos.length>3?`+${photos.length-3}`:'');const tr=document.createElement('tr');tr.innerHTML=`<td><input class="row-check" type="checkbox" value="${esc(r.id)}"></td><td>患者${String(i+1).padStart(3,'0')}</td><td>${esc(r.patient_name)}</td><td>${esc(r.medical_record_no)}</td><td>${esc(new Date(r.collected_at).toLocaleString('zh-CN',{hour12:false}))}</td><td>Wagner ${r.grade} 级</td><td>${preview||'—'}</td><td><button class="row-delete" data-id="${esc(r.id)}">删除</button></td>`;body.append(tr)}body.querySelectorAll('.row-delete').forEach(b=>b.onclick=()=>deleteCloudRecords([b.dataset.id]))}
-async function saveCloudCurrent(){const patient=$('#patient').value.trim(),recordNo=$('#record').value.trim();if(!cloudSession){alert('要真正上传照片和档案，请先配置 Supabase 并登录云端账号。');return false}if(!patient||!recordNo){alert('请先填写患者姓名和病历号。');return false}try{const id=crypto.randomUUID(),paths=[];for(let i=0;i<photoFiles.length;i++){const dataUrl=await compressPhoto(photoFiles[i]),blob=await(await fetch(dataUrl)).blob(),path=`${cloudSession.user.id}/${id}/${String(i+1).padStart(2,'0')}.jpg`;await cloudRequest(`/storage/v1/object/${CLOUD_BUCKET}/${path.split('/').map(encodeURIComponent).join('/')}`,{method:'POST',headers:{'Content-Type':'image/jpeg','x-upsert':'false'},body:blob});paths.push(path)}const record={id,user_id:cloudSession.user.id,patient_name:patient,medical_record_no:recordNo,collected_at:new Date(dateEl.value).toISOString(),grade:Number($('#grade').textContent.trim()[0]),grade_name:$('#gradeName').textContent,reason:$('#reason').textContent,indicators:{ulcer:selected('ulcer'),depth:selected('depth'),infection:selected('infection'),gangrene:selected('gangrene')},details:detailsNow(),photo_paths:paths};await cloudRequest('/rest/v1/wagner_records',{method:'POST',headers:{Prefer:'return=minimal'},body:JSON.stringify(record)});await refreshCloudRecords();return true}catch(e){alert(`云端保存或照片上传失败：${e.message}`);return false}}
-async function deleteCloudRecords(ids){if(!ids.length||!confirm(`确定从云端删除 ${ids.length} 条档案及其照片？`))return;try{for(const r of cloudRows.filter(x=>ids.includes(x.id))){const paths=r.photo_paths||[];if(paths.length)await cloudRequest(`/storage/v1/object/${CLOUD_BUCKET}`,{method:'DELETE',body:JSON.stringify({prefixes:paths})});await cloudRequest(`/rest/v1/wagner_records?id=eq.${encodeURIComponent(r.id)}`,{method:'DELETE'})}await refreshCloudRecords()}catch(e){alert(`云端删除失败：${e.message}`)}}
-$('#supabaseUrl').value=loadCloudConfig().url||'';$('#supabaseKey').value=loadCloudConfig().key||'';
-$('#connectCloud').onclick=()=>{try{saveCloudConfig();cloudStatus('连接信息已保存；请登录');alert('连接信息已保存在此浏览器。anon / publishable key 可用于前端，但必须先按 README 配置 RLS。')}catch(e){alert(e.message)}};
-$('#cloudLogin').onclick=()=>cloudAuth('login');$('#cloudSignup').onclick=()=>cloudAuth('signup');$('#cloudLogout').onclick=cloudLogout;
-try{cloudSession=JSON.parse(localStorage.getItem(CLOUD_SESSION_KEY)||'null')}catch{cloudSession=null}if(cloudSession?.access_token){cloudStatus(`已登录：${cloudSession.user?.email||''}`,true);refreshCloudRecords()}else cloudStatus('本地模式');
-$('#saveNext').onclick=async()=>{if(await saveCloudCurrent()){clearCurrent();window.scrollTo({top:0,behavior:'smooth'});toastMessage('已上传并保存，可以录入下一名患者')}};
-$('#deleteSelected').onclick=()=>cloudSession?deleteCloudRecords($$('.row-check:checked').map(x=>x.value)):deleteRecords($$('.row-check:checked').map(x=>x.value));
-$('#selectAll').onchange=e=>$$('.row-check').forEach(x=>x.checked=e.target.checked);
-$('#exportJson').onclick=()=>{const rows=cloudSession?cloudRows:orderedRecords();download(`糖尿病足Wagner患者数据_${fileStamp()}.json`,JSON.stringify({exportedAt:new Date().toISOString(),mode:cloudSession?'supabase-cloud':'local-browser',records:rows},null,2),'application/json;charset=utf-8')};
-$('#exportCsv').onclick=()=>{const rows=cloudSession?[...cloudRows].sort((a,b)=>new Date(a.collected_at)-new Date(b.collected_at)):orderedRecords().map(r=>({...r,patient_name:r.patient,medical_record_no:r.recordNo,collected_at:r.collectedAt,grade_name:r.gradeName,photo_paths:r.photos||[]})),head=['患者编号','姓名','病历号','采集时间','Wagner级别','分级名称','溃疡','创面最深组织','深部感染并发症','坏疽范围','部位','其他部位/侧别','长(cm)','宽(cm)','深(cm)','创面床表现','局部感染表现','具体并发症','照片数量','判级依据'],q=v=>'"'+String(v??'').replace(/"/g,'""')+'"',lines=[head.map(q).join(',')];rows.forEach((r,i)=>{const d=r.details||{},a=r.indicators||{};lines.push([`患者${String(i+1).padStart(3,'0')}`,r.patient_name,r.medical_record_no,new Date(r.collected_at).toLocaleString('zh-CN',{hour12:false}),r.grade,r.grade_name||r.gradeName,a.ulcer,a.depth,a.infection,a.gangrene,(d.sites||[]).join('、'),d.siteOther,d.length,d.width,d.woundDepth,(d.bed||[]).join('、'),(d.localSigns||[]).join('、'),(d.complications||[]).join('、'),(r.photo_paths||[]).length,r.reason].map(q).join(','))});download(`糖尿病足Wagner患者数据_${fileStamp()}.csv`,'\ufeff'+lines.join('\r\n'),'text/csv;charset=utf-8')};
-if(!cloudSession)renderRecords();
+// Public project configuration. Permissions are enforced by Supabase RLS.
+const BUILTIN_CLOUD_CONFIG = Object.freeze({
+  url: 'https://yqcwhsyxltxwgtvuicpi.supabase.co',
+  key: 'sb_publishable_4q-seMul-wJH5mtmf4FU6A_x01LxGML'
+});
+const CLOUD_SESSION_KEY = 'wagner-session-yqcwhsyxltxwgtvuicpi-v2';
+const CLOUD_BUCKET = 'wagner-foot-photos';
+let cloudSession = null, cloudRows = [], cloudAdmin = false, cloudBusy = false;
+let cloudGeneration = 0, roleWarning = '';
+function loadCloudConfig() { return BUILTIN_CLOUD_CONFIG; }
+function cloudHeaders(token) {
+  const headers = {apikey: BUILTIN_CLOUD_CONFIG.key};
+  if (token) headers.Authorization = `Bearer ${token}`;
+  return headers;
+}
+function persistSession(data) {
+  cloudSession = data;
+  localStorage.setItem(CLOUD_SESSION_KEY, JSON.stringify(data));
+}
+let refreshPromise = null;
+async function cloudFetch(path, options = {}, retry = true) {
+  const authRequest = path.startsWith('/auth/v1/signup') || path.startsWith('/auth/v1/token');
+  const headers = {...cloudHeaders(authRequest ? null : cloudSession?.access_token), ...options.headers};
+  if (options.body && !(options.body instanceof Blob) && !headers['Content-Type']) headers['Content-Type'] = 'application/json';
+  const res = await fetch(BUILTIN_CLOUD_CONFIG.url + path, {...options, headers});
+  if (res.status === 401 && retry && !authRequest && cloudSession?.refresh_token) {
+    if (!refreshPromise) refreshPromise = (async () => {
+      const response = await fetch(BUILTIN_CLOUD_CONFIG.url + '/auth/v1/token?grant_type=refresh_token', {
+        method: 'POST', headers: {...cloudHeaders(), 'Content-Type': 'application/json'},
+        body: JSON.stringify({refresh_token: cloudSession.refresh_token})
+      });
+      if (!response.ok) throw new Error('登录已过期，请退出后重新登录。');
+      const data = await response.json();
+      if (cloudSession) persistSession(data);
+    })().finally(() => { refreshPromise = null; });
+    await refreshPromise;
+    return cloudFetch(path, options, false);
+  }
+  if (!res.ok) {
+    let data;
+    try { data = await res.json(); } catch { data = {}; }
+    const error = new Error(data.msg || data.message || data.error_description || data.error || `请求失败 (${res.status})`);
+    error.status = res.status;
+    throw error;
+  }
+  return res;
+}
+async function cloudRequest(path, options = {}) {
+  const res = await cloudFetch(path, options);
+  const text = await res.text();
+  return text ? JSON.parse(text) : null;
+}
+function cloudStatus(text, online = Boolean(cloudSession)) {
+  $('#cloudStatus').textContent = text;
+  $('#cloudStatus').style.color = online ? 'var(--green)' : 'var(--muted)';
+  $('#cloudLogout').hidden = !online;
+  $('#cloudLogin').hidden = online;
+  $('#cloudSignup').hidden = online;
+  $('#cloudEmail').hidden = online;
+  $('#cloudPassword').hidden = online;
+  $('#adminTools').hidden = !online || !cloudAdmin;
+  $('#roleHint').textContent = online ? (roleWarning || (cloudAdmin ? '管理员：可管理所有账号档案' : '普通账号：仅可管理自己的档案')) : '登录后可上传并管理云端档案';
+}
+function sortedCloudRows() {
+  return [...cloudRows].sort((a,b) => new Date(a.collected_at) - new Date(b.collected_at) || new Date(a.created_at) - new Date(b.created_at) || a.id.localeCompare(b.id));
+}
+async function cloudAuth(kind) {
+  if (cloudBusy) return;
+  const email = $('#cloudEmail').value.trim(), password = $('#cloudPassword').value;
+  if (!$('#cloudEmail').checkValidity() || !email || !password) { alert('请填写完整邮箱（含 @）和密码。'); return; }
+  cloudBusy = true;
+  try {
+    const path = kind === 'signup' ? '/auth/v1/signup' : '/auth/v1/token?grant_type=password';
+    const data = await cloudRequest(path, {method:'POST', body:JSON.stringify({email, password})});
+    if (!data?.access_token) {
+      cloudStatus('请查收确认邮件，确认后回来登录', false);
+      alert('注册已提交。若要求邮箱确认，请打开收到的邮件完成确认，再回到此网页登录。');
+      return;
+    }
+    persistSession(data);
+    $('#cloudPassword').value = '';
+    await refreshCloudRecords();
+  } catch(e) { alert(`登录或注册失败：${e.message}`); }
+  finally { cloudBusy = false; }
+}
+async function cloudLogout() {
+  if (cloudBusy) { alert('正在保存或导出，请完成后再退出。'); return; }
+  const oldToken = cloudSession?.access_token;
+  cloudSession = null; cloudAdmin = false; cloudRows = []; roleWarning = '';
+  cloudGeneration++;
+  localStorage.removeItem(CLOUD_SESSION_KEY);
+  $('#cloudPassword').value = '';
+  $('#recordRows').replaceChildren();
+  renderRecords();
+  cloudStatus('未登录');
+  if (oldToken) {
+    try { await fetch(BUILTIN_CLOUD_CONFIG.url + '/auth/v1/logout?scope=local', {method:'POST', headers:cloudHeaders(oldToken)}); } catch {}
+  }
+}
+async function refreshCloudRecords() {
+  if (!cloudSession) { renderRecords(); cloudStatus('未登录'); return false; }
+  const generation = ++cloudGeneration;
+  try {
+    cloudStatus('正在读取云端档案…');
+    roleWarning = '';
+    const user = await cloudRequest('/auth/v1/user');
+    if (generation !== cloudGeneration) return;
+    cloudSession.user = user;
+    try { cloudAdmin = (await cloudRequest('/rest/v1/rpc/is_wagner_admin', {method:'POST', body:'{}'})) === true; }
+    catch(e) {
+      cloudAdmin = false;
+      if (![400,404].includes(e.status)) throw e;
+      roleWarning = '管理员功能尚未配置：请在 SQL Editor 运行新版 supabase-setup.sql';
+    }
+    // Paginate so exports include more than Supabase's default 1,000-row response.
+    const mine = !cloudAdmin || $('#adminScope').value === 'mine';
+    const filter = mine ? `&user_id=eq.${encodeURIComponent(user.id)}` : '';
+    const rows = [], pageSize = 500;
+    for (let offset = 0; ; offset += pageSize) {
+      const page = await cloudRequest(`/rest/v1/wagner_records?select=*&order=collected_at.asc,created_at.asc,id.asc${filter}&limit=${pageSize}&offset=${offset}`);
+      if (generation !== cloudGeneration) return;
+      if (!Array.isArray(page)) throw new Error('云端返回的档案格式不正确');
+      rows.push(...page);
+      if (page.length < pageSize) break;
+    }
+    if (generation !== cloudGeneration) return false;
+    cloudRows = rows;
+    cloudStatus(`${cloudAdmin ? '管理员' : '已登录'}：${user.email} · ${rows.length} 例`);
+    await renderCloudRecords(generation);
+    return true;
+  } catch(e) {
+    if (generation !== cloudGeneration) return;
+    cloudRows = []; cloudAdmin = false;
+    $('#recordRows').replaceChildren();
+    $('#recordCount').textContent = '读取失败';
+    cloudStatus('读取失败，请刷新重试');
+    alert(`读取云端档案失败：${e.message}`);
+    return false;
+  }
+}
+function objectPath(path) { return path.split('/').map(encodeURIComponent).join('/'); }
+async function signedPhoto(path) {
+  const data = await cloudRequest(`/storage/v1/object/sign/${CLOUD_BUCKET}/${objectPath(path)}`, {method:'POST', body:JSON.stringify({expiresIn:900})});
+  const signed = data.signedURL || data.signedUrl;
+  if (!signed) throw new Error('未获取到照片预览地址');
+  if (signed.startsWith('https://')) {
+    if (new URL(signed).origin !== BUILTIN_CLOUD_CONFIG.url) throw new Error('照片地址与项目不符');
+    return signed;
+  }
+  return BUILTIN_CLOUD_CONFIG.url + (signed.startsWith('/storage/v1/') ? signed : '/storage/v1' + (signed.startsWith('/') ? signed : '/' + signed));
+}
+async function renderCloudRecords(generation = cloudGeneration) {
+  const body = $('#recordRows'), rows = sortedCloudRows();
+  body.replaceChildren();
+  $('#recordCount').textContent = `云端共 ${rows.length} 例`;
+  $('#selectAll').checked = false;
+  if (!rows.length) { body.innerHTML = '<tr><td class="empty-row" colspan="8">当前范围暂无云端档案</td></tr>'; return; }
+  // Attach rows immediately, then load photo previews without delaying the table.
+  rows.forEach((r,i) => {
+    const tr = document.createElement('tr');
+    tr.innerHTML = `<td><input class="row-check" type="checkbox" value="${esc(r.id)}" aria-label="选择患者"></td><td>患者${String(i+1).padStart(3,'0')}</td><td>${esc(r.patient_name)}${cloudAdmin ? `<small style="display:block;color:#65758b" title="${esc(r.user_id)}">录入账号 ${esc(r.user_id.slice(0,8))}</small>` : ''}</td><td>${esc(r.medical_record_no)}</td><td>${esc(new Date(r.collected_at).toLocaleString('zh-CN',{hour12:false}))}</td><td>Wagner ${r.grade} 级</td><td class="cloud-photos">${r.photo_paths?.length ? '加载照片…' : '—'}</td><td><button class="row-delete">删除</button></td>`;
+    tr.querySelector('.row-delete').onclick = () => deleteCloudRecords([r.id]);
+    body.append(tr);
+    const paths = r.photo_paths || [], cell = tr.querySelector('.cloud-photos');
+    Promise.all(paths.map(path => signedPhoto(path).catch(() => null))).then(urls => {
+      if (generation !== cloudGeneration) return;
+      cell.replaceChildren();
+      if (!paths.length) { cell.textContent = '—'; return; }
+      urls.forEach((url,j) => {
+        if (!url) { cell.append(document.createTextNode(`照片${j+1}加载失败 `)); return; }
+        const a = document.createElement('a'); a.href = url; a.target = '_blank'; a.rel = 'noopener noreferrer';
+        const img = document.createElement('img'); img.src = url; img.alt = `伤口照片 ${j+1}`;
+        a.append(img); cell.append(a);
+      });
+    });
+  });
+}
+async function saveCloudCurrent() {
+  if (!cloudSession) { alert('请先在“账号登录”中注册或登录，再保存上传。'); $('#cloudEmail').focus(); return false; }
+  const patient = $('#patient').value.trim(), recordNo = $('#record').value.trim();
+  if (!patient || !recordNo || !dateEl.value || !dateEl.checkValidity()) { alert('请填写患者姓名、病历号和有效的采集日期。'); return false; }
+  if (['length','width','woundDepth'].some(id => !$('#'+id).checkValidity())) { alert('创面尺寸请填写非负数。'); return false; }
+  const id = crypto.randomUUID(), paths = [], files = [...photoFiles];
+  const r = {id, user_id:cloudSession.user.id, patient_name:patient, medical_record_no:recordNo, collected_at:new Date(dateEl.value).toISOString(), grade:Number($('#grade').textContent.trim()[0]), grade_name:$('#gradeName').textContent, reason:$('#reason').textContent, indicators:{ulcer:selected('ulcer'),depth:selected('depth'),infection:selected('infection'),gangrene:selected('gangrene')}, details:detailsNow(), photo_paths:paths};
+  let saved = false;
+  try {
+    for (let i = 0; i < files.length; i++) {
+      const dataUrl = await compressPhoto(files[i]), blob = await (await fetch(dataUrl)).blob();
+      const path = `${r.user_id}/${id}/${String(i+1).padStart(2,'0')}.jpg`;
+      await cloudRequest(`/storage/v1/object/${CLOUD_BUCKET}/${objectPath(path)}`, {method:'POST',headers:{'Content-Type':'image/jpeg','x-upsert':'false'},body:blob});
+      paths.push(path);
+    }
+    await cloudRequest('/rest/v1/wagner_records', {method:'POST',headers:{Prefer:'return=minimal'},body:JSON.stringify(r)});
+    saved = true;
+    await refreshCloudRecords();
+    return true;
+  } catch(e) {
+    if (!saved && paths.length) {
+      try { await cloudRequest(`/storage/v1/object/${CLOUD_BUCKET}`, {method:'DELETE',body:JSON.stringify({prefixes:paths})}); } catch {}
+    }
+    alert(`保存或照片上传失败：${e.message}。当前表单已保留，请核对后重试。`);
+    return false;
+  }
+}
+async function deleteCloudRecords(ids) {
+  if (cloudBusy || !cloudSession || !ids.length) return;
+  if (!confirm(`确定从云端删除 ${ids.length} 条档案及其照片？此操作无法撤销。`)) return;
+  cloudBusy = true;
+  try {
+    for (const r of cloudRows.filter(row => ids.includes(row.id))) {
+      if (r.photo_paths?.length) await cloudRequest(`/storage/v1/object/${CLOUD_BUCKET}`, {method:'DELETE',body:JSON.stringify({prefixes:r.photo_paths})});
+      await cloudRequest(`/rest/v1/wagner_records?id=eq.${encodeURIComponent(r.id)}`, {method:'DELETE',headers:{Prefer:'return=minimal'}});
+    }
+    await refreshCloudRecords();
+  } catch(e) { alert(`删除未全部完成，请刷新后核对：${e.message}`); }
+  finally { cloudBusy = false; }
+}
+$('#cloudLogin').onclick = () => cloudAuth('login');
+$('#cloudSignup').onclick = () => cloudAuth('signup');
+$('#cloudLogout').onclick = cloudLogout;
+$('#refreshCloud').onclick = () => { if (!cloudBusy) refreshCloudRecords(); };
+$('#adminScope').onchange = () => { if (!cloudBusy) refreshCloudRecords(); };
+$('#saveNext').onclick = async () => {
+  if (cloudBusy) return;
+  cloudBusy = true;
+  $('#saveNext').disabled = true;
+  $('#saveNext').textContent = '正在上传并保存…';
+  try {
+    if (await saveCloudCurrent()) { clearCurrent(); window.scrollTo({top:0,behavior:'smooth'}); toastMessage('已上传并保存，可以录入下一名患者'); }
+  } finally {
+    cloudBusy = false; $('#saveNext').disabled = false; $('#saveNext').textContent = '保存本例并继续下一名患者';
+  }
+};
+$('#reset').onclick = () => { if (!cloudBusy && confirm('清空当前未保存的评估？')) clearCurrent(); };
+$('#deleteSelected').onclick = () => cloudSession ? deleteCloudRecords($$('.row-check:checked').map(x => x.value)) : deleteRecords($$('.row-check:checked').map(x => x.value));
+$('#selectAll').onchange = e => $$('.row-check').forEach(x => x.checked = e.target.checked);
+$('#exportJson').onclick = async () => {
+  if (cloudBusy) return;
+  if (!cloudSession) { download(`糖尿病足本地档案_${fileStamp()}.json`,JSON.stringify({records:orderedRecords()},null,2),'application/json;charset=utf-8'); return; }
+  cloudBusy = true; $('#exportJson').disabled = true;
+  try {
+    if (!await refreshCloudRecords()) throw new Error('档案未读取成功，请稍后重试');
+    const rows = sortedCloudRows(), records = [];
+    for (let i = 0; i < rows.length; i++) {
+      const r = rows[i], photos = [];
+      for (const path of r.photo_paths || []) {
+        const res = await cloudFetch(`/storage/v1/object/authenticated/${CLOUD_BUCKET}/${objectPath(path)}`);
+        photos.push(await readFile(await res.blob()));
+      }
+      records.push({...r,patientNumber:`患者${String(i+1).padStart(3,'0')}`,photos});
+    }
+    download(`糖尿病足Wagner患者数据_${fileStamp()}.json`,JSON.stringify({exportedAt:new Date().toISOString(),scope:cloudAdmin?$('#adminScope').value:'mine',records},null,2),'application/json;charset=utf-8');
+    toastMessage(`已导出 ${records.length} 条档案（含照片）`);
+  } catch(e) { alert(`导出失败：${e.message}。未生成不完整的导出文件，请重试。`); }
+  finally { cloudBusy = false; $('#exportJson').disabled = false; }
+};
+$('#exportCsv').onclick = () => {
+  if (cloudBusy) return;
+  const rows = cloudSession ? sortedCloudRows() : orderedRecords().map(r => ({...r,patient_name:r.patient,medical_record_no:r.recordNo,collected_at:r.collectedAt,grade_name:r.gradeName,photo_paths:r.photos||[]}));
+  const head = ['患者编号','姓名','病历号','采集时间','Wagner级别','分级名称','溃疡','创面最深组织','深部感染并发症','坏疽范围','部位','其他部位/侧别','长(cm)','宽(cm)','深(cm)','创面床表现','局部感染表现','具体并发症','照片数量','判级依据','录入账号ID'];
+  const q = v => '"' + String(v??'').replace(/^[=+@-]/,"'$&").replace(/"/g,'""') + '"';
+  const lines = [head.map(q).join(',')];
+  rows.forEach((r,i) => { const d=r.details||{},a=r.indicators||{}; lines.push([`患者${String(i+1).padStart(3,'0')}`,r.patient_name,r.medical_record_no,new Date(r.collected_at).toLocaleString('zh-CN',{hour12:false}),r.grade,r.grade_name,a.ulcer,a.depth,a.infection,a.gangrene,(d.sites||[]).join('、'),d.siteOther,d.length,d.width,d.woundDepth,(d.bed||[]).join('、'),(d.localSigns||[]).join('、'),(d.complications||[]).join('、'),(r.photo_paths||[]).length,r.reason,r.user_id].map(q).join(',')); });
+  download(`糖尿病足Wagner患者数据_${fileStamp()}.csv`,'\ufeff'+lines.join('\r\n'),'text/csv;charset=utf-8');
+};
+try { cloudSession = JSON.parse(localStorage.getItem(CLOUD_SESSION_KEY)||'null'); } catch { cloudSession=null; }
+if (cloudSession?.access_token) refreshCloudRecords();
+else { renderRecords(); cloudStatus('未登录'); }
+
 calculate();
 </script>
 </body>
