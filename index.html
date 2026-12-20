@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f5f8fc">
+<title>糖尿病足 Wagner 分级评估</title>
+<style>
+:root{--ink:#172b4d;--muted:#65758b;--line:#dfe7f0;--blue:#2563eb;--teal:#087e8b;--bg:#f5f8fc;--white:#fff;--red:#b42318;--amber:#a15c00;--green:#087443;--shadow:0 12px 34px rgba(30,55,90,.07)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;color:var(--ink);line-height:1.55}button,input,select{font:inherit}.top{background:linear-gradient(115deg,#102b52,#145c79);color:white;padding:26px max(20px,calc((100vw - 1120px)/2));padding-bottom:30px}.topline{display:flex;align-items:center;gap:11px}.logo{width:42px;height:42px;border:1px solid #ffffff55;border-radius:13px;display:grid;place-items:center;font-size:23px;background:#ffffff12}.top h1{font-size:clamp(20px,3vw,28px);line-height:1.2;margin:0;font-weight:720}.top p{margin:9px 0 0 53px;color:#d5e6f1;font-size:14px}.wrap{max-width:1120px;margin:-14px auto 45px;padding:0 20px;display:grid;grid-template-columns:minmax(0,1.45fr) minmax(280px,.75fr);gap:18px;align-items:start}.card{background:var(--white);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);padding:22px;margin-bottom:16px}.card h2{font-size:17px;margin:0 0 17px;display:flex;align-items:center;gap:10px}.num{background:#eaf2ff;color:var(--blue);height:26px;width:26px;border-radius:9px;display:inline-grid;place-items:center;font-size:13px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.field label,.question-label{display:block;font-size:13px;font-weight:650;color:#344563;margin-bottom:7px}.field input[type=text],.field input[type=datetime-local]{width:100%;height:43px;border:1px solid #ccd7e4;border-radius:9px;padding:0 12px;color:var(--ink);background:white;outline:none}.field input:focus{border-color:#5b8def;box-shadow:0 0 0 3px #dbeafe}.upload{border:1.5px dashed #bdcada;border-radius:12px;background:#fafcff;padding:17px;display:flex;gap:14px;align-items:center;cursor:pointer;min-height:105px}.upload:hover{border-color:var(--blue);background:#f5f9ff}.upload-icon{font-size:26px;background:#eaf2ff;width:45px;height:45px;border-radius:12px;display:grid;place-items:center}.upload strong{font-size:14px}.upload small{display:block;color:var(--muted);font-size:12px;margin-top:3px}.upload input{display:none}.photo-list{display:flex;gap:9px;flex-wrap:wrap;margin-top:12px}.thumb{position:relative;width:86px;height:76px;border-radius:9px;overflow:hidden;border:1px solid var(--line)}.thumb img{width:100%;height:100%;object-fit:cover}.thumb button{position:absolute;right:3px;top:3px;border:0;border-radius:50%;width:21px;height:21px;background:#16243bcc;color:white;cursor:pointer;line-height:1}.metric{padding:15px 0;border-top:1px solid #edf1f6}.metric:first-of-type{border-top:0;padding-top:0}.options{display:flex;flex-wrap:wrap;gap:8px}.opt{position:relative}.opt input{position:absolute;opacity:0;pointer-events:none}.opt span{display:block;border:1px solid #d4deea;padding:8px 12px;border-radius:9px;font-size:13px;color:#344563;cursor:pointer;background:white;transition:.15s}.opt input:checked+span{border-color:#4f7fe8;background:#edf4ff;color:#174ea6;box-shadow:inset 0 0 0 1px #4f7fe8}.hint{font-size:12px;color:var(--muted);margin:7px 0 0}.notice{border-radius:10px;padding:11px 13px;font-size:12px;background:#fff8e8;color:#805000;margin-top:13px}.result{position:sticky;top:16px}.result-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px}.result-head h2{margin:0}.live{font-size:11px;color:var(--green);background:#e8f7ef;border-radius:999px;padding:5px 9px}.gradebox{background:linear-gradient(145deg,#f0f6ff,#f3fbfc);border:1px solid #dce9f5;border-radius:14px;text-align:center;padding:19px 15px;margin-bottom:14px}.grade-caption{font-size:12px;color:var(--muted)}.grade{font-size:53px;font-weight:760;line-height:1.16;color:#1d4ed8;margin:4px 0}.grade small{font-size:18px}.gradename{font-weight:700;font-size:17px}.reason{font-size:13px;color:#52647c;margin:12px 0 0;text-align:left;background:#ffffffc9;border-radius:9px;padding:11px 12px}.summary{font-size:13px;color:#52647c;margin:0}.action{width:100%;margin-top:14px;border:0;border-radius:10px;background:#1d4ed8;color:white;font-weight:650;height:44px;cursor:pointer}.action:hover{background:#1942b8}.secondary{background:#eef3fa;color:#344563}.secondary:hover{background:#e1eaf5}.alert{display:none;margin-top:12px;border-radius:10px;padding:12px;background:#fff0ee;color:#9b2118;font-size:13px;font-weight:600}.alert.show{display:block}.protocol{font-size:12px;color:#62738a}.protocol details{margin-top:10px}.protocol summary{cursor:pointer;color:#365478;font-weight:650}.protocol ul{padding-left:18px;margin:8px 0}.foot{text-align:center;color:#8290a2;font-size:11px;padding:0 15px 25px}.toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:#183451;color:white;padding:10px 16px;border-radius:9px;font-size:13px;opacity:0;transition:.2s;pointer-events:none}.toast.show{opacity:1}
+.field input[type=number]{width:100%;height:43px;border:1px solid #ccd7e4;border-radius:9px;padding:0 12px;color:var(--ink);background:#fff;outline:none}.field input[type=number]:focus{border-color:#5b8def;box-shadow:0 0 0 3px #dbeafe}.detail-field{margin-top:12px;max-width:340px}.size-grid{grid-template-columns:repeat(3,1fr)}.complication-options{margin-top:9px}
+.archive{grid-column:1/-1}.archive-tools{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 14px}.toolbtn{border:1px solid #cfdae8;border-radius:9px;background:white;color:#344563;padding:9px 13px;font-size:13px;font-weight:650;cursor:pointer}.toolbtn.primary{background:#1d4ed8;color:white;border-color:#1d4ed8}.toolbtn.danger{color:#a52a21;border-color:#ecc9c5}.toolbtn:hover{filter:brightness(.97)}.archive-note{font-size:12px;color:var(--muted);margin:-7px 0 13px}.table-wrap{overflow:auto;border:1px solid var(--line);border-radius:10px}.records-table{width:100%;border-collapse:collapse;min-width:760px;font-size:13px}.records-table th,.records-table td{text-align:left;padding:10px 11px;border-bottom:1px solid #edf1f6;vertical-align:middle}.records-table th{background:#f7f9fc;color:#52647c;font-size:12px;white-space:nowrap}.records-table tr:last-child td{border-bottom:0}.records-table .check{width:35px}.empty-row{text-align:center!important;color:#8290a2;padding:22px!important}.records-table img{height:38px;width:48px;object-fit:cover;border-radius:5px;vertical-align:middle;margin-right:3px}.row-delete{border:0;color:#a52a21;background:#fff0ee;border-radius:7px;padding:6px 9px;cursor:pointer}.record-count{margin-left:auto;font-size:12px;color:var(--muted);align-self:center}
+@media(max-width:760px){.wrap{display:block;margin-top:-12px;padding:0 12px}.top{padding:20px 16px 27px}.top p{margin-left:0}.card{padding:17px;border-radius:14px}.result{position:static}.grid{grid-template-columns:1fr}.grade{font-size:46px}.record-count{width:100%;margin:0}}
+@media print{body{background:#fff}.top{background:#fff;color:#172b4d;padding:10px 0}.top p{color:#65758b}.wrap{display:block;max-width:none;margin:10px 0;padding:0}.card{box-shadow:none;break-inside:avoid}.result{position:static}.action,.upload,.toast{display:none!important}.foot{padding:10px}}
+</style>
+</head>
+<body>
+<header class="top"><div class="topline"><div class="logo">✚</div><h1>糖尿病足伤口评估</h1></div><p>Wagner 分级辅助记录 · 根据当前所见自动计算</p></header>
+<main class="wrap">
+<section>
+  <div class="card">
+    <h2><span class="num">1</span>患者信息</h2>
+    <div class="grid">
+      <div class="field"><label for="patient">患者姓名</label><input id="patient" type="text" autocomplete="name" placeholder="请输入患者姓名"></div>
+      <div class="field"><label for="record">病历号</label><input id="record" type="text" placeholder="请输入病历号"></div>
+      <div class="field"><label for="date">采集日期与时间</label><input id="date" type="datetime-local"></div>
+      <div class="field"><label>伤口照片</label><label class="upload" for="photos"><span class="upload-icon">📷</span><span><strong>选择或拍摄照片</strong><small>图片仅在当前页面预览，不会上传到服务器</small></span><input id="photos" type="file" accept="image/*" capture="environment" multiple></label><div class="photo-list" id="photoList"></div></div>
+    </div>
+  </div>
+  <div class="card">
+    <h2><span class="num">2</span>分级指标</h2>
+    <div class="metric"><div class="question-label">A. 是否存在开放性足部溃疡？</div><div class="options">
+      <label class="opt"><input type="radio" name="ulcer" value="no" checked><span>否：皮肤完整</span></label>
+      <label class="opt"><input type="radio" name="ulcer" value="yes"><span>是：存在开放性溃疡</span></label>
+    </div><p class="hint">无开放性溃疡时为 0 级（可伴畸形、胼胝或其他高危表现）。</p></div>
+    <div class="metric"><div class="question-label">B. 创面部位</div><div class="options">
+      <label class="opt"><input type="checkbox" name="site" value="趾部"><span>趾部</span></label><label class="opt"><input type="checkbox" name="site" value="前足"><span>前足</span></label><label class="opt"><input type="checkbox" name="site" value="中足"><span>中足</span></label><label class="opt"><input type="checkbox" name="site" value="后足/足跟"><span>后足/足跟</span></label><label class="opt"><input type="checkbox" name="site" value="足底"><span>足底</span></label><label class="opt"><input type="checkbox" name="site" value="足背"><span>足背</span></label>
+    </div><div class="field detail-field"><label for="siteOther">其他部位 / 侧别</label><input id="siteOther" type="text" placeholder="例如：左足第 2 趾外侧"></div></div>
+    <div class="metric"><div class="question-label">C. 创面尺寸（厘米，可选）</div><div class="grid size-grid"><div class="field"><label for="length">长度</label><input id="length" type="number" min="0" step="0.1" placeholder="cm"></div><div class="field"><label for="width">宽度</label><input id="width" type="number" min="0" step="0.1" placeholder="cm"></div><div class="field"><label for="woundDepth">深度</label><input id="woundDepth" type="number" min="0" step="0.1" placeholder="cm"></div></div><p class="hint">建议使用同一测量方法记录；深度填写数值后仍需在下方选择组织受累层次。</p></div>
+    <div class="metric"><div class="question-label">D. 创面最深受累组织</div><div class="options">
+      <label class="opt"><input type="radio" name="depth" value="skin" checked><span>皮肤 / 真皮</span></label>
+      <label class="opt"><input type="radio" name="depth" value="subcutaneous"><span>皮下脂肪</span></label>
+      <label class="opt"><input type="radio" name="depth" value="deep"><span>筋膜 / 肌肉 / 肌腱 / 韧带</span></label>
+      <label class="opt"><input type="radio" name="depth" value="bone"><span>关节囊 / 骨</span></label>
+    </div><p class="hint">按最深处选择。浅表创面可累及皮肤/皮下组织；累及深筋膜、肌腱、关节囊或骨时考虑 Wagner 2 级，需再结合感染并发症判断。</p></div>
+    <div class="metric"><div class="question-label">E. 创面床表现（可多选）</div><div class="options">
+      <label class="opt"><input type="checkbox" name="bed" value="肉芽组织"><span>肉芽组织</span></label><label class="opt"><input type="checkbox" name="bed" value="腐肉/纤维素"><span>腐肉 / 纤维素</span></label><label class="opt"><input type="checkbox" name="bed" value="焦痂/坏死组织"><span>焦痂 / 坏死组织</span></label><label class="opt"><input type="checkbox" name="bed" value="骨/肌腱暴露"><span>骨 / 肌腱暴露</span></label><label class="opt"><input type="checkbox" name="bed" value="窦道/潜行"><span>窦道 / 潜行</span></label>
+    </div></div>
+    <div class="metric"><div class="question-label">F. 局部感染观察（可多选）</div><div class="options">
+      <label class="opt"><input type="checkbox" name="localSigns" value="红斑"><span>红斑</span></label><label class="opt"><input type="checkbox" name="localSigns" value="局部温度升高"><span>局部温度升高</span></label><label class="opt"><input type="checkbox" name="localSigns" value="肿胀/硬结"><span>肿胀 / 硬结</span></label><label class="opt"><input type="checkbox" name="localSigns" value="压痛/疼痛"><span>压痛 / 疼痛</span></label><label class="opt"><input type="checkbox" name="localSigns" value="脓性分泌物"><span>脓性分泌物</span></label><label class="opt"><input type="checkbox" name="localSigns" value="异味"><span>异味</span></label>
+    </div><p class="hint">这些表现用于记录感染征象，单独勾选不会自动判为 Wagner 3 级。</p></div>
+    <div class="metric"><div class="question-label">G. 深部感染并发症</div><div class="options">
+      <label class="opt"><input type="radio" name="infection" value="no" checked><span>未见脓肿、骨髓炎或化脓性关节炎证据</span></label>
+      <label class="opt"><input type="radio" name="infection" value="yes"><span>有：脓肿/骨髓炎/化脓性关节炎</span></label>
+      <label class="opt"><input type="radio" name="infection" value="unknown"><span>疑似或待检查</span></label>
+    </div><div class="options complication-options"><label class="opt"><input type="checkbox" name="complication" value="脓肿"><span>脓肿</span></label><label class="opt"><input type="checkbox" name="complication" value="骨髓炎"><span>骨髓炎</span></label><label class="opt"><input type="checkbox" name="complication" value="化脓性关节炎"><span>化脓性关节炎</span></label></div><p class="hint">按临床诊断或检查结果勾选。选择具体并发症将自动按 Wagner 3 级参与判定；疑似情况需进一步评估。</p></div>
+    <div class="metric"><div class="question-label">H. 坏疽范围</div><div class="options">
+      <label class="opt"><input type="radio" name="gangrene" value="none" checked><span>无坏疽</span></label>
+      <label class="opt"><input type="radio" name="gangrene" value="local"><span>局限性：趾、前足或足跟局部</span></label>
+      <label class="opt"><input type="radio" name="gangrene" value="extensive"><span>广泛性：累及大部/全足</span></label>
+    </div><p class="hint">依据坏疽范围优先判级：局限性 4 级，广泛性 5 级。</p></div>
+    <div class="notice">若同时符合多个表现，系统按最高级别输出。Wagner 分级不涵盖全部感染严重度、缺血程度或全身状况，需由临床人员结合检查复核。</div>
+  </div>
+</section>
+<aside>
+  <div class="card result">
+    <div class="result-head"><h2><span class="num">3</span>评估结果</h2><span class="live">● 实时计算</span></div>
+    <div class="gradebox"><div class="grade-caption">当前 Wagner 分级</div><div class="grade" id="grade">0<small> 级</small></div><div class="gradename" id="gradeName">无开放性溃疡</div><div class="reason" id="reason">皮肤完整；符合 Wagner 0 级描述。</div></div>
+    <p class="summary" id="summary">请完成患者信息和分级指标。结果为辅助记录，需由医护人员确认。</p>
+    <div class="alert" id="alert"></div>
+    <button class="action" id="print">打印 / 保存为 PDF</button>
+    <button class="action" id="saveNext">保存本例并继续下一名患者</button>
+    <button class="action secondary" id="reset">重置评估</button>
+    <div class="protocol"><details><summary>Wagner 分级参考定义</summary><ul><li>0 级：无开放性溃疡，可有畸形或胼胝等高危足表现。</li><li>1 级：浅表溃疡，局限于皮肤/真皮。</li><li>2 级：较深溃疡，累及肌腱、关节囊等深部组织，未见脓肿或骨髓炎等。</li><li>3 级：深部溃疡伴脓肿、骨髓炎或化脓性关节炎。</li><li>4 级：局限性坏疽（如趾、前足或足跟）。</li><li>5 级：广泛性坏疽，累及大部或全足。</li></ul></details><p>本工具用于结构化记录和分级辅助，不替代诊断、影像/实验室检查或治疗决策。</p></div>
+  </div>
+</aside>
+<section class="card archive">
+  <h2><span class="num">4</span>患者档案管理</h2>
+  <p class="archive-note">按采集日期时间排序并自动编号。档案仅保存在当前浏览器中；导出 JSON 可包含照片，CSV 用于表格查看。</p>
+  <div class="archive-tools"><button class="toolbtn primary" id="exportJson">导出全部数据（JSON，含照片）</button><button class="toolbtn" id="exportCsv">导出表格（CSV）</button><button class="toolbtn danger" id="deleteSelected">删除所选</button><span class="record-count" id="recordCount">共 0 例</span></div>
+  <div class="table-wrap"><table class="records-table"><thead><tr><th class="check"><input type="checkbox" id="selectAll" aria-label="全选"></th><th>患者编号</th><th>姓名</th><th>病历号</th><th>采集时间</th><th>Wagner 级别</th><th>照片</th><th>操作</th></tr></thead><tbody id="recordRows"><tr><td class="empty-row" colspan="8">暂无已保存的患者档案</td></tr></tbody></table></div>
+</section>
+</main>
+<footer class="foot">患者资料与照片仅保存在当前浏览器本地；请妥善管理设备与导出文件。</footer>
+<div class="toast" id="toast">已清空本次评估</div>
+<script>
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const dateEl=$('#date');
+function localNow(){const d=new Date(),p=n=>String(n).padStart(2,'0');return `${d.getFullYear()}-${p(d.getMonth()+1)}-${p(d.getDate())}T${p(d.getHours())}:${p(d.getMinutes())}`}
+dateEl.value=localNow();
+let photoUrls=[],photoFiles=[];
+const STORAGE_KEY='diabetic-foot-wagner-records-v1';
+function getRecords(){try{return JSON.parse(localStorage.getItem(STORAGE_KEY)||'[]')}catch{return []}}
+function setRecords(rows){localStorage.setItem(STORAGE_KEY,JSON.stringify(rows))}
+$('#photos').addEventListener('change',e=>{photoUrls.forEach(URL.revokeObjectURL);photoFiles=[...e.target.files];photoUrls=photoFiles.map(f=>URL.createObjectURL(f));renderPhotos();calculate();});
+function renderPhotos(){const box=$('#photoList');box.replaceChildren();photoUrls.forEach((url,i)=>{const item=document.createElement('div');item.className='thumb';const img=document.createElement('img');img.src=url;img.alt=`伤口照片 ${i+1}`;const b=document.createElement('button');b.type='button';b.textContent='×';b.setAttribute('aria-label','删除照片');b.onclick=()=>{URL.revokeObjectURL(photoUrls[i]);photoUrls.splice(i,1);photoFiles.splice(i,1);renderPhotos();calculate()};item.append(img,b);box.append(item)})}
+function selected(n){return $(`input[name="${n}"]:checked`).value}
+function checkedValues(name){return $$(`input[name="${name}"]:checked`).map(x=>x.value)}
+function detailsNow(){return{sites:checkedValues('site'),siteOther:$('#siteOther').value.trim(),length:$('#length').value,width:$('#width').value,woundDepth:$('#woundDepth').value,bed:checkedValues('bed'),localSigns:checkedValues('localSigns'),complications:checkedValues('complication')}}
+function calculate(){const ulcer=selected('ulcer'),depth=selected('depth'),infection=selected('infection'),gangrene=selected('gangrene'),complications=checkedValues('complication');let g=0,name='',why='';
+ if(gangrene==='extensive'){g=5;name='广泛性坏疽';why='坏疽累及大部或全足，符合 Wagner 5 级。'}
+ else if(gangrene==='local'){g=4;name='局限性坏疽';why='存在趾、前足或足跟等局限性坏疽，符合 Wagner 4 级。'}
+ else if(ulcer==='no'){g=0;name='无开放性溃疡';why='皮肤完整；符合 Wagner 0 级描述。'}
+ else if(infection==='yes'||complications.length){g=3;name='深部溃疡伴感染并发症';why=`存在${complications.length?complications.join('、'):'脓肿、骨髓炎或化脓性关节炎'}，符合 Wagner 3 级。`}
+ else if(depth==='bone'){g=2;name='深达关节囊/骨';why='创面达到关节囊或骨；未确认深部感染并发症，暂按 Wagner 2 级记录，需结合临床复核。'}
+ else if(depth==='deep'){g=2;name='累及深部组织';why='创面累及深筋膜、肌肉、肌腱等深部组织，未确认脓肿/骨髓炎等，符合 Wagner 2 级描述。'}
+ else if(depth==='subcutaneous'){g=1;name='浅表溃疡累及皮下';why='创面累及皮肤/皮下组织，未确认深部结构受累或感染并发症，按 Wagner 1 级辅助记录。'}
+ else{g=1;name='浅表溃疡';why='创面局限于皮肤/真皮，符合 Wagner 1 级。'}
+ $('#grade').innerHTML=`${g}<small> 级</small>`;$('#gradeName').textContent=name;$('#reason').textContent=why;
+ const alert=$('#alert');if(g>=4){alert.textContent='发现坏疽表现：请尽快由临床团队评估血供、感染和组织存活情况。';alert.classList.add('show')}else if(g===3){alert.textContent='深部感染并发症：建议及时临床评估和处理。';alert.classList.add('show')}else if(infection==='unknown'&&ulcer==='yes'){alert.textContent='感染情况待明确：建议结合查体、影像和实验室检查复核级别。';alert.classList.add('show')}else{alert.classList.remove('show')}
+ const patient=$('#patient').value.trim()||'未填写';const record=$('#record').value.trim()||'未填写';const dt=dateEl.value?new Date(dateEl.value).toLocaleString('zh-CN',{hour12:false}):'未填写';const detail=detailsNow(),site=[...detail.sites,detail.siteOther].filter(Boolean).join('、')||'未填部位',size=[detail.length,detail.width,detail.woundDepth].some(Boolean)?`尺寸：${detail.length||'—'}×${detail.width||'—'}×${detail.woundDepth||'—'} cm`:'未填尺寸';$('#summary').textContent=`患者：${patient}　病历号：${record}　采集时间：${dt}　部位：${site}　${size}　照片：${photoUrls.length} 张`;
+}
+$$('input').forEach(el=>el.addEventListener('input',calculate));$$('input[type=radio]').forEach(el=>el.addEventListener('change',calculate));
+$('#print').onclick=()=>window.print();
+function clearCurrent(){$('#patient').value='';$('#record').value='';dateEl.value=localNow();$$('input[type=radio]').forEach(x=>x.checked=x.value===({ulcer:'no',depth:'skin',infection:'no',gangrene:'none'}[x.name]));$$('input[type=checkbox]').forEach(x=>x.checked=false);['siteOther','length','width','woundDepth'].forEach(id=>$('#'+id).value='');photoUrls.forEach(URL.revokeObjectURL);photoUrls=[];photoFiles=[];$('#photos').value='';renderPhotos();calculate()}
+function readFile(file){return new Promise((resolve,reject)=>{const reader=new FileReader();reader.onload=()=>resolve(reader.result);reader.onerror=reject;reader.readAsDataURL(file)})}
+function compressPhoto(file){return new Promise((resolve,reject)=>{const img=new Image(),url=URL.createObjectURL(file);img.onload=()=>{const scale=Math.min(1,1280/Math.max(img.width,img.height)),canvas=document.createElement('canvas');canvas.width=Math.round(img.width*scale);canvas.height=Math.round(img.height*scale);canvas.getContext('2d').drawImage(img,0,0,canvas.width,canvas.height);URL.revokeObjectURL(url);resolve(canvas.toDataURL('image/jpeg',.82))};img.onerror=()=>{URL.revokeObjectURL(url);readFile(file).then(resolve,reject)};img.src=url})}
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function orderedRecords(){return getRecords().sort((a,b)=>new Date(a.collectedAt)-new Date(b.collectedAt)||new Date(a.savedAt)-new Date(b.savedAt))}
+async function saveCurrent(){const patient=$('#patient').value.trim(),recordNo=$('#record').value.trim();if(!patient||!recordNo){alert('请先填写患者姓名和病历号，再保存并继续。');return false}if(!dateEl.value){alert('请填写采集日期与时间。');return false}const indicators={ulcer:selected('ulcer'),depth:selected('depth'),infection:selected('infection'),gangrene:selected('gangrene')};const photos=await Promise.all(photoFiles.map(compressPhoto));const r={id:(crypto.randomUUID?crypto.randomUUID():`${Date.now()}-${Math.random()}`),patient,recordNo,collectedAt:new Date(dateEl.value).toISOString(),savedAt:new Date().toISOString(),grade:Number($('#grade').textContent.trim()[0]),gradeName:$('#gradeName').textContent,reason:$('#reason').textContent,indicators,details:detailsNow(),photos};try{const rows=getRecords();rows.push(r);setRecords(rows);renderRecords();return true}catch{alert('保存失败，当前浏览器存储空间可能不足。请先导出或删除旧档案后重试。');return false}}
+function renderRecords(){const rows=orderedRecords(),body=$('#recordRows');body.replaceChildren();$('#recordCount').textContent=`共 ${rows.length} 例`;$('#selectAll').checked=false;if(!rows.length){body.innerHTML='<tr><td class="empty-row" colspan="8">暂无已保存的患者档案</td></tr>';return}rows.forEach((r,i)=>{const tr=document.createElement('tr'),previews=(r.photos||[]).slice(0,3).map((src,j)=>`<img src="${src}" alt="照片${j+1}">`).join('')+((r.photos||[]).length>3?`+${r.photos.length-3}`:'');tr.innerHTML=`<td><input class="row-check" type="checkbox" value="${esc(r.id)}" aria-label="选择患者"></td><td>患者${String(i+1).padStart(3,'0')}</td><td>${esc(r.patient)}</td><td>${esc(r.recordNo)}</td><td>${esc(new Date(r.collectedAt).toLocaleString('zh-CN',{hour12:false}))}</td><td>Wagner ${r.grade} 级</td><td>${previews||'—'}</td><td><button class="row-delete" data-id="${esc(r.id)}">删除</button></td>`;body.append(tr)});body.querySelectorAll('.row-delete').forEach(b=>b.onclick=()=>deleteRecords([b.dataset.id]))}
+function deleteRecords(ids){if(!ids.length)return;if(!confirm(`确定删除 ${ids.length} 条患者档案？此操作无法撤销。`))return;setRecords(getRecords().filter(r=>!ids.includes(r.id)));renderRecords()}
+function download(name,content,type){const blob=new Blob([content],{type}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)}
+function fileStamp(){return localNow().replace(/[:T]/g,'-')}
+$('#saveNext').onclick=async()=>{if(await saveCurrent()){clearCurrent();window.scrollTo({top:0,behavior:'smooth'});toastMessage('已保存本例，可以录入下一名患者')}};
+$('#reset').onclick=()=>{if(!confirm('清空本次患者信息、照片和分级选择？'))return;clearCurrent();toastMessage('已清空本次评估')};
+function toastMessage(msg){const t=$('#toast');t.textContent=msg;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),1700)}
+$('#selectAll').onchange=e=>$$('.row-check').forEach(x=>x.checked=e.target.checked);
+$('#deleteSelected').onclick=()=>deleteRecords($$('.row-check:checked').map(x=>x.value));
+$('#exportJson').onclick=()=>{const rows=orderedRecords().map((r,i)=>({...r,patientNumber:`患者${String(i+1).padStart(3,'0')}`}));download(`糖尿病足Wagner患者数据_${fileStamp()}.json`,JSON.stringify({exportedAt:new Date().toISOString(),records:rows},null,2),'application/json;charset=utf-8')};
+$('#exportCsv').onclick=()=>{const rows=orderedRecords(),head=['患者编号','姓名','病历号','采集时间','Wagner级别','分级名称','溃疡','创面最深组织','深部感染并发症','坏疽范围','部位','其他部位/侧别','长(cm)','宽(cm)','深(cm)','创面床表现','局部感染表现','具体并发症','照片数量','判级依据'],q=v=>'"'+String(v??'').replace(/"/g,'""')+'"',lines=[head.map(q).join(',')];rows.forEach((r,i)=>{const d=r.details||{};lines.push([`患者${String(i+1).padStart(3,'0')}`,r.patient,r.recordNo,new Date(r.collectedAt).toLocaleString('zh-CN',{hour12:false}),r.grade,r.gradeName,r.indicators.ulcer,r.indicators.depth,r.indicators.infection,r.indicators.gangrene,(d.sites||[]).join('、'),d.siteOther,d.length,d.width,d.woundDepth,(d.bed||[]).join('、'),(d.localSigns||[]).join('、'),(d.complications||[]).join('、'),(r.photos||[]).length,r.reason].map(q).join(','))});download(`糖尿病足Wagner患者数据_${fileStamp()}.csv`,'\ufeff'+lines.join('\r\n'),'text/csv;charset=utf-8')};
+renderRecords();
+calculate();
+</script>
+</body>
+</html>
