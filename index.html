@@ -39,7 +39,7 @@
       <div class="field"><label for="patient">患者姓名</label><input id="patient" type="text" autocomplete="name" placeholder="请输入患者姓名"></div>
       <div class="field"><label for="record">病历号</label><input id="record" type="text" placeholder="请输入病历号"></div>
       <div class="field"><label for="date">采集日期与时间</label><input id="date" type="datetime-local"></div>
-      <div class="field"><label>伤口照片</label><label class="upload" for="photos"><span class="upload-icon">📷</span><span><strong>选择或拍摄照片</strong><small>登录后点击保存，将照片上传至云端私有存储</small></span><input id="photos" type="file" accept="image/*" capture="environment" multiple></label><div class="photo-list" id="photoList"></div></div>
+      <div class="field"><label>伤口照片</label><label class="upload" for="photos"><span class="upload-icon">📷</span><span><strong>从相册选择照片</strong><small>可选择多张图片；登录后保存时上传到云端私有存储</small></span><input id="photos" type="file" accept="image/*" multiple></label><div class="photo-list" id="photoList"></div></div>
     </div>
   </div>
   <div class="card">
@@ -47,29 +47,33 @@
     <div class="metric"><div class="question-label">A. 是否存在开放性足部溃疡？</div><div class="options">
       <label class="opt"><input type="radio" name="ulcer" value="no" checked><span>否：皮肤完整</span></label>
       <label class="opt"><input type="radio" name="ulcer" value="yes"><span>是：存在开放性溃疡</span></label>
-    </div><p class="hint">无开放性溃疡时为 0 级（可伴畸形、胼胝或其他高危表现）。</p></div>
-    <div class="metric"><div class="question-label">B. 创面部位</div><div class="options">
+    </div><p class="hint">无破口时记录高危表现，按 0 级（高危足）辅助记录。</p></div>
+    <div class="metric"><div class="question-label">B. 无破口时的高危足表现（可多选）</div><div class="options">
+      <label class="opt"><input type="checkbox" name="riskSigns" value="足部皮肤发凉"><span>足部皮肤发凉</span></label><label class="opt"><input type="checkbox" name="riskSigns" value="麻木/感觉减退"><span>麻木 / 感觉减退</span></label><label class="opt"><input type="checkbox" name="riskSigns" value="足部形态改变"><span>足部形态改变</span></label><label class="opt"><input type="checkbox" name="riskSigns" value="胼胝/压力点"><span>胼胝 / 压力点</span></label>
+    </div><p class="hint">该项用于描述无破口的高危表现；若已有破口，以溃疡深度和坏疽等表现判断级别。</p></div>
+    <div class="metric"><div class="question-label">C. 创面部位</div><div class="options">
       <label class="opt"><input type="checkbox" name="site" value="趾部"><span>趾部</span></label><label class="opt"><input type="checkbox" name="site" value="前足"><span>前足</span></label><label class="opt"><input type="checkbox" name="site" value="中足"><span>中足</span></label><label class="opt"><input type="checkbox" name="site" value="后足/足跟"><span>后足/足跟</span></label><label class="opt"><input type="checkbox" name="site" value="足底"><span>足底</span></label><label class="opt"><input type="checkbox" name="site" value="足背"><span>足背</span></label>
     </div><div class="field detail-field"><label for="siteOther">其他部位 / 侧别</label><input id="siteOther" type="text" placeholder="例如：左足第 2 趾外侧"></div></div>
-    <div class="metric"><div class="question-label">C. 创面尺寸（厘米，可选）</div><div class="grid size-grid"><div class="field"><label for="length">长度</label><input id="length" type="number" min="0" step="0.1" placeholder="cm"></div><div class="field"><label for="width">宽度</label><input id="width" type="number" min="0" step="0.1" placeholder="cm"></div><div class="field"><label for="woundDepth">深度</label><input id="woundDepth" type="number" min="0" step="0.1" placeholder="cm"></div></div><p class="hint">建议使用同一测量方法记录；深度填写数值后仍需在下方选择组织受累层次。</p></div>
-    <div class="metric"><div class="question-label">D. 创面最深受累组织</div><div class="options">
-      <label class="opt"><input type="radio" name="depth" value="skin" checked><span>皮肤 / 真皮</span></label>
-      <label class="opt"><input type="radio" name="depth" value="subcutaneous"><span>皮下脂肪</span></label>
-      <label class="opt"><input type="radio" name="depth" value="deep"><span>筋膜 / 肌肉 / 肌腱 / 韧带</span></label>
-      <label class="opt"><input type="radio" name="depth" value="bone"><span>关节囊 / 骨</span></label>
-    </div><p class="hint">按最深处选择。浅表创面可累及皮肤/皮下组织；累及深筋膜、肌腱、关节囊或骨时考虑 Wagner 2 级，需再结合感染并发症判断。</p></div>
-    <div class="metric"><div class="question-label">E. 创面床表现（可多选）</div><div class="options">
+    <div class="metric"><div class="question-label">D. 创面尺寸（厘米，可选）</div><div class="grid size-grid"><div class="field"><label for="length">长度</label><input id="length" type="number" min="0" step="0.1" placeholder="cm"></div><div class="field"><label for="width">宽度</label><input id="width" type="number" min="0" step="0.1" placeholder="cm"></div><div class="field"><label for="woundDepth">深度</label><input id="woundDepth" type="number" min="0" step="0.1" placeholder="cm"></div></div><p class="hint">建议使用同一测量方法记录；深度数值和组织层次分别记录。</p></div>
+    <div class="metric"><div class="question-label">E. 创面最深受累组织（按最深处选择）</div><div class="options">
+      <label class="opt"><input type="radio" name="depth" value="skin" checked><span>表皮浅层破口</span></label>
+      <label class="opt"><input type="radio" name="depth" value="subcutaneous"><span>皮下黄色组织 / 脂肪或筋膜可见，未达骨</span></label>
+      <label class="opt"><input type="radio" name="depth" value="deep"><span>累及肌肉、肌腱或韧带，未达骨</span></label>
+      <label class="opt"><input type="radio" name="depth" value="bone"><span>已达骨组织</span></label>
+      <label class="opt"><input type="radio" name="depth" value="unknown"><span>无法判断 / 待检查</span></label>
+    </div><p class="hint">按你提供的标准：表皮浅层对应 1 级；黄色组织/筋膜或肌肉、韧带受累但未达骨对应 2 级；骨受累还需结合脓肿或骨髓炎确认 3 级。</p></div>
+    <div class="metric"><div class="question-label">F. 创面床表现（可多选）</div><div class="options">
       <label class="opt"><input type="checkbox" name="bed" value="肉芽组织"><span>肉芽组织</span></label><label class="opt"><input type="checkbox" name="bed" value="腐肉/纤维素"><span>腐肉 / 纤维素</span></label><label class="opt"><input type="checkbox" name="bed" value="焦痂/坏死组织"><span>焦痂 / 坏死组织</span></label><label class="opt"><input type="checkbox" name="bed" value="骨/肌腱暴露"><span>骨 / 肌腱暴露</span></label><label class="opt"><input type="checkbox" name="bed" value="窦道/潜行"><span>窦道 / 潜行</span></label>
     </div></div>
-    <div class="metric"><div class="question-label">F. 局部感染观察（可多选）</div><div class="options">
+    <div class="metric"><div class="question-label">G. 局部感染观察（可多选）</div><div class="options">
       <label class="opt"><input type="checkbox" name="localSigns" value="红斑"><span>红斑</span></label><label class="opt"><input type="checkbox" name="localSigns" value="局部温度升高"><span>局部温度升高</span></label><label class="opt"><input type="checkbox" name="localSigns" value="肿胀/硬结"><span>肿胀 / 硬结</span></label><label class="opt"><input type="checkbox" name="localSigns" value="压痛/疼痛"><span>压痛 / 疼痛</span></label><label class="opt"><input type="checkbox" name="localSigns" value="脓性分泌物"><span>脓性分泌物</span></label><label class="opt"><input type="checkbox" name="localSigns" value="异味"><span>异味</span></label>
     </div><p class="hint">这些表现用于记录感染征象，单独勾选不会自动判为 Wagner 3 级。</p></div>
-    <div class="metric"><div class="question-label">G. 深部感染并发症</div><div class="options">
+    <div class="metric"><div class="question-label">H. 深部并发症确认</div><div class="options">
       <label class="opt"><input type="radio" name="infection" value="no" checked><span>未见脓肿、骨髓炎或化脓性关节炎证据</span></label>
       <label class="opt"><input type="radio" name="infection" value="yes"><span>有：脓肿/骨髓炎/化脓性关节炎</span></label>
       <label class="opt"><input type="radio" name="infection" value="unknown"><span>疑似或待检查</span></label>
-    </div><div class="options complication-options"><label class="opt"><input type="checkbox" name="complication" value="脓肿"><span>脓肿</span></label><label class="opt"><input type="checkbox" name="complication" value="骨髓炎"><span>骨髓炎</span></label><label class="opt"><input type="checkbox" name="complication" value="化脓性关节炎"><span>化脓性关节炎</span></label></div><p class="hint">按临床诊断或检查结果勾选。选择具体并发症将自动按 Wagner 3 级参与判定；疑似情况需进一步评估。</p></div>
-    <div class="metric"><div class="question-label">H. 坏疽范围</div><div class="options">
+    </div><div class="options complication-options"><label class="opt"><input type="checkbox" name="complication" value="脓肿"><span>脓肿</span></label><label class="opt"><input type="checkbox" name="complication" value="骨髓炎"><span>骨髓炎</span></label><label class="opt"><input type="checkbox" name="complication" value="化脓性关节炎"><span>化脓性关节炎</span></label></div><p class="hint">按临床判断或检查结果记录。按当前自定义标准，3 级需要“骨受累”并确认脓肿或骨髓炎；恶臭或脓液只作观察记录，不单独触发 3 级。</p></div>
+    <div class="metric"><div class="question-label">I. 坏疽范围</div><div class="options">
       <label class="opt"><input type="radio" name="gangrene" value="none" checked><span>无坏疽</span></label>
       <label class="opt"><input type="radio" name="gangrene" value="local"><span>局限性：趾、前足或足跟局部</span></label>
       <label class="opt"><input type="radio" name="gangrene" value="extensive"><span>广泛性：累及大部/全足</span></label>
@@ -86,7 +90,7 @@
     <button class="action" id="print">打印 / 保存为 PDF</button>
     <button class="action" id="saveNext">保存本例并继续下一名患者</button>
     <button class="action secondary" id="reset">重置评估</button>
-    <div class="protocol"><details><summary>Wagner 分级参考定义</summary><ul><li>0 级：无开放性溃疡，可有畸形或胼胝等高危足表现。</li><li>1 级：浅表溃疡，局限于皮肤/真皮。</li><li>2 级：较深溃疡，累及肌腱、关节囊等深部组织，未见脓肿或骨髓炎等。</li><li>3 级：深部溃疡伴脓肿、骨髓炎或化脓性关节炎。</li><li>4 级：局限性坏疽（如趾、前足或足跟）。</li><li>5 级：广泛性坏疽，累及大部或全足。</li></ul></details><p>本工具用于结构化记录和分级辅助，不替代诊断、影像/实验室检查或治疗决策。</p></div>
+    <div class="protocol"><details><summary>本页面使用的分级定义（按用户提供版本）</summary><ul><li>0 级（高危足）：无破口，可记录发凉、麻木、足形改变等。</li><li>1 级（表浅溃疡）：表皮浅层破口，无感染表现。</li><li>2 级（深部溃疡）：皮下黄色组织/筋膜，或肌肉、韧带等受累，未达骨。</li><li>3 级（骨受累并深部并发症）：达到骨并确认脓肿或骨髓炎。</li><li>4 级（局部坏疽）：趾或前足局部坏死。</li><li>5 级（广泛坏疽）：大部或全足坏死。</li></ul></details><p>此处按你提供的自定义描述计算；不同临床机构/指南的 Wagner 定义表述可能不同，请由临床人员复核后使用。</p></div>
   </div>
 </aside>
 <section class="card archive">
@@ -112,18 +116,21 @@ $('#photos').addEventListener('change',e=>{photoUrls.forEach(URL.revokeObjectURL
 function renderPhotos(){const box=$('#photoList');box.replaceChildren();photoUrls.forEach((url,i)=>{const item=document.createElement('div');item.className='thumb';const img=document.createElement('img');img.src=url;img.alt=`伤口照片 ${i+1}`;const b=document.createElement('button');b.type='button';b.textContent='×';b.setAttribute('aria-label','删除照片');b.onclick=()=>{URL.revokeObjectURL(photoUrls[i]);photoUrls.splice(i,1);photoFiles.splice(i,1);renderPhotos();calculate()};item.append(img,b);box.append(item)})}
 function selected(n){return $(`input[name="${n}"]:checked`).value}
 function checkedValues(name){return $$(`input[name="${name}"]:checked`).map(x=>x.value)}
-function detailsNow(){return{sites:checkedValues('site'),siteOther:$('#siteOther').value.trim(),length:$('#length').value,width:$('#width').value,woundDepth:$('#woundDepth').value,bed:checkedValues('bed'),localSigns:checkedValues('localSigns'),complications:checkedValues('complication')}}
-function calculate(){const ulcer=selected('ulcer'),depth=selected('depth'),infection=selected('infection'),gangrene=selected('gangrene'),complications=checkedValues('complication');let g=0,name='',why='';
- if(gangrene==='extensive'){g=5;name='广泛性坏疽';why='坏疽累及大部或全足，符合 Wagner 5 级。'}
- else if(gangrene==='local'){g=4;name='局限性坏疽';why='存在趾、前足或足跟等局限性坏疽，符合 Wagner 4 级。'}
- else if(ulcer==='no'){g=0;name='无开放性溃疡';why='皮肤完整；符合 Wagner 0 级描述。'}
- else if(infection==='yes'||complications.length){g=3;name='深部溃疡伴感染并发症';why=`存在${complications.length?complications.join('、'):'脓肿、骨髓炎或化脓性关节炎'}，符合 Wagner 3 级。`}
- else if(depth==='bone'){g=2;name='深达关节囊/骨';why='创面达到关节囊或骨；未确认深部感染并发症，暂按 Wagner 2 级记录，需结合临床复核。'}
- else if(depth==='deep'){g=2;name='累及深部组织';why='创面累及深筋膜、肌肉、肌腱等深部组织，未确认脓肿/骨髓炎等，符合 Wagner 2 级描述。'}
- else if(depth==='subcutaneous'){g=1;name='浅表溃疡累及皮下';why='创面累及皮肤/皮下组织，未确认深部结构受累或感染并发症，按 Wagner 1 级辅助记录。'}
- else{g=1;name='浅表溃疡';why='创面局限于皮肤/真皮，符合 Wagner 1 级。'}
- $('#grade').innerHTML=`${g}<small> 级</small>`;$('#gradeName').textContent=name;$('#reason').textContent=why;
- const alert=$('#alert');if(g>=4){alert.textContent='发现坏疽表现：请尽快由临床团队评估血供、感染和组织存活情况。';alert.classList.add('show')}else if(g===3){alert.textContent='深部感染并发症：建议及时临床评估和处理。';alert.classList.add('show')}else if(infection==='unknown'&&ulcer==='yes'){alert.textContent='感染情况待明确：建议结合查体、影像和实验室检查复核级别。';alert.classList.add('show')}else{alert.classList.remove('show')}
+function detailsNow(){return{sites:checkedValues('site'),siteOther:$('#siteOther').value.trim(),length:$('#length').value,width:$('#width').value,woundDepth:$('#woundDepth').value,bed:checkedValues('bed'),riskSigns:checkedValues('riskSigns'),localSigns:checkedValues('localSigns'),complications:checkedValues('complication')}}
+function calculate(){const ulcer=selected('ulcer'),depth=selected('depth'),infection=selected('infection'),gangrene=selected('gangrene'),complications=checkedValues('complication'),localSigns=checkedValues('localSigns'),riskSigns=checkedValues('riskSigns');let g=null,name='待复核',why='请按所给分级条件检查各项指标。';
+ if(gangrene==='extensive'){g=5;name='广泛坏疽';why='坏死累及大半只脚或整只脚，符合当前采用标准的 5 级。'}
+ else if(gangrene==='local'){g=4;name='局部坏疽';why='坏疽局限于脚趾或前足，符合当前采用标准的 4 级。'}
+ else if(ulcer==='no'&&infection==='no'&&!complications.length){g=0;name='高危足';why=riskSigns.length?`无皮肤破口；记录到${riskSigns.join('、')}，符合当前采用标准的 0 级（高危足）。`:'无皮肤破口，符合当前采用标准的 0 级（高危足）。'}
+ else if(ulcer==='yes'&&depth==='bone'&&(complications.includes('脓肿')||complications.includes('骨髓炎'))){g=3;name='深部感染 + 骨受累';why=`创面已达骨并确认${complications.filter(x=>x==='脓肿'||x==='骨髓炎').join('、')}，符合当前采用标准的 3 级。`}
+ else if(ulcer==='yes'&&infection==='yes'&&depth!=='bone'){why='已选择深部并发症，但创面未记录达骨；按当前采用标准，3 级需骨受累并确认脓肿或骨髓炎，请复核组织深度和诊断。'}
+ else if(ulcer==='yes'&&complications.length&&!['bone'].includes(depth)){why='已选择脓肿或骨髓炎，但创面未记录达骨；按当前采用标准，3 级需同时满足骨受累，请复核。'}
+ else if(ulcer==='yes'&&depth==='bone'){why='已记录骨受累，但尚未同时确认脓肿或骨髓炎；该组合不符合当前采用的 3 级条件，请临床复核。'}
+ else if(ulcer==='yes'&&['subcutaneous','deep'].includes(depth)){g=2;name='深部溃疡';why='受累达到黄色皮下组织/筋膜，或肌肉、肌腱、韧带；未达骨，符合当前采用标准的 2 级。'}
+ else if(ulcer==='yes'&&depth==='skin'&&infection==='no'&&!complications.length&&!localSigns.length){g=1;name='表浅溃疡';why='破口局限于表皮浅层，未记录周围感染表现，符合当前采用标准的 1 级。'}
+ else if(ulcer==='yes'&&depth==='skin'&&(infection!=='no'||complications.length||localSigns.length)){why='表皮浅层破口伴有感染观察征象或感染状态未明确；当前标准要求 1 级无感染，请临床复核。恶臭或脓液本身不单独判为 3 级。'}
+ else if(ulcer==='no'){why='无破口但同时选择了感染表现或深部并发症；请复核指标是否误选。'}
+ $('#grade').innerHTML=g===null?'—<small></small>':`${g}<small> 级</small>`;$('#gradeName').textContent=name;$('#reason').textContent=why;
+ const alert=$('#alert');if(g>=4){alert.textContent='发现坏疽表现：请尽快由临床团队评估血供、感染和组织存活情况。';alert.classList.add('show')}else if(g===3){alert.textContent='骨受累并确认脓肿或骨髓炎：建议及时临床评估和处理。';alert.classList.add('show')}else if(g===null){alert.textContent='当前指标组合不满足所选分级条件，暂不输出级别；请核对并由临床人员复核。';alert.classList.add('show')}else{alert.classList.remove('show')}
  const patient=$('#patient').value.trim()||'未填写';const record=$('#record').value.trim()||'未填写';const dt=dateEl.value?new Date(dateEl.value).toLocaleString('zh-CN',{hour12:false}):'未填写';const detail=detailsNow(),site=[...detail.sites,detail.siteOther].filter(Boolean).join('、')||'未填部位',size=[detail.length,detail.width,detail.woundDepth].some(Boolean)?`尺寸：${detail.length||'—'}×${detail.width||'—'}×${detail.woundDepth||'—'} cm`:'未填尺寸';$('#summary').textContent=`患者：${patient}　病历号：${record}　采集时间：${dt}　部位：${site}　${size}　照片：${photoUrls.length} 张`;
 }
 $$('input').forEach(el=>el.addEventListener('input',calculate));$$('input[type=radio]').forEach(el=>el.addEventListener('change',calculate));
@@ -328,6 +335,7 @@ async function renderCloudRecords(generation = cloudGeneration) {
 }
 async function saveCloudCurrent() {
   if (!cloudSession) { alert('请先在“账号登录”中注册或登录，再保存上传。'); $('#cloudEmail').focus(); return false; }
+  if ($('#gradeName').textContent === '待复核') { alert('当前指标组合暂不能确定 Wagner 级别，请先核对指标并由临床人员复核。'); return false; }
   const patient = $('#patient').value.trim(), recordNo = $('#record').value.trim();
   if (!patient || !recordNo || !dateEl.value || !dateEl.checkValidity()) { alert('请填写患者姓名、病历号和有效的采集日期。'); return false; }
   if (['length','width','woundDepth'].some(id => !$('#'+id).checkValidity())) { alert('创面尺寸请填写非负数。'); return false; }
@@ -408,10 +416,10 @@ $('#exportJson').onclick = async () => {
 $('#exportCsv').onclick = () => {
   if (cloudBusy) return;
   const rows = cloudSession ? sortedCloudRows() : orderedRecords().map(r => ({...r,patient_name:r.patient,medical_record_no:r.recordNo,collected_at:r.collectedAt,grade_name:r.gradeName,photo_paths:r.photos||[]}));
-  const head = ['患者编号','姓名','病历号','采集时间','Wagner级别','分级名称','溃疡','创面最深组织','深部感染并发症','坏疽范围','部位','其他部位/侧别','长(cm)','宽(cm)','深(cm)','创面床表现','局部感染表现','具体并发症','照片数量','判级依据','录入账号ID'];
+  const head = ['患者编号','姓名','病历号','采集时间','Wagner级别','分级名称','溃疡','高危足表现','创面最深组织','深部感染并发症','坏疽范围','部位','其他部位/侧别','长(cm)','宽(cm)','深(cm)','创面床表现','局部感染表现','具体并发症','照片数量','判级依据','录入账号ID'];
   const q = v => '"' + String(v??'').replace(/^[=+@-]/,"'$&").replace(/"/g,'""') + '"';
   const lines = [head.map(q).join(',')];
-  rows.forEach((r,i) => { const d=r.details||{},a=r.indicators||{}; lines.push([`患者${String(i+1).padStart(3,'0')}`,r.patient_name,r.medical_record_no,new Date(r.collected_at).toLocaleString('zh-CN',{hour12:false}),r.grade,r.grade_name,a.ulcer,a.depth,a.infection,a.gangrene,(d.sites||[]).join('、'),d.siteOther,d.length,d.width,d.woundDepth,(d.bed||[]).join('、'),(d.localSigns||[]).join('、'),(d.complications||[]).join('、'),(r.photo_paths||[]).length,r.reason,r.user_id].map(q).join(',')); });
+  rows.forEach((r,i) => { const d=r.details||{},a=r.indicators||{}; lines.push([`患者${String(i+1).padStart(3,'0')}`,r.patient_name,r.medical_record_no,new Date(r.collected_at).toLocaleString('zh-CN',{hour12:false}),r.grade,r.grade_name,a.ulcer,(d.riskSigns||[]).join('、'),a.depth,a.infection,a.gangrene,(d.sites||[]).join('、'),d.siteOther,d.length,d.width,d.woundDepth,(d.bed||[]).join('、'),(d.localSigns||[]).join('、'),(d.complications||[]).join('、'),(r.photo_paths||[]).length,r.reason,r.user_id].map(q).join(',')); });
   download(`糖尿病足Wagner患者数据_${fileStamp()}.csv`,'\ufeff'+lines.join('\r\n'),'text/csv;charset=utf-8');
 };
 try { cloudSession = JSON.parse(localStorage.getItem(CLOUD_SESSION_KEY)||'null'); } catch { cloudSession=null; }
